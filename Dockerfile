@@ -8,7 +8,7 @@ RUN npm run build
 FROM nginxinc/nginx-unprivileged:1.31.7-alpine3.24@sha256:378d0c32f6562f7fd9629170797f57d2b953aa09be983b3daaf4809bb039ca00
 USER 0
 RUN apk add --no-cache --upgrade \
-    libexpat=2.9.0-r0 \
+    libexpat=2.11.0-r0 \
     libx11=1.8.14-r0 \
     pcre2=10.49-r0 \
     tiff=4.7.2-r0
